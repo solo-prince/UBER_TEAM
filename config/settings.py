@@ -1,0 +1,6 @@
+BROKER = "localhost"
+PORT = 1883
+
+HARSH_ACCEL_THRESHOLD = 8     # kmph change per sample
+HARSH_BRAKE_THRESHOLD = -8
+OVERSPEED_LIMIT = 100
